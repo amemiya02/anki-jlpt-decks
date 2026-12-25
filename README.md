@@ -56,7 +56,6 @@ N3–N1 按在该级别真题中出现的场次分级（同一场多次出现只
 - **补词**　新增 673 个真题中出现过的词条，主要为 N2 和 N1；另为 125 个没有例句的词条补上例句。
 - **配图**　1,947 个词条配有图片：动画剧照 1,289 个，附日语场景句、译文和朗读；实物照片 658 个。
 - **真题出处**　卡片背面底部标出该词考过的场次与题型，以及在各级别出现的场次。
-- **分级别发布**　N5–N1 各一个文件，可只下载需要的级别。
 
 ### 卡片模板
 
@@ -97,17 +96,9 @@ N3–N1 按在该级别真题中出现的场次分级（同一场多次出现只
    - iOS / iPadOS：[AnkiMobile Flashcards](https://apps.apple.com/app/ankimobile-flashcards/id373493387)
    - Android：[Play Store](https://play.google.com/store/apps/details?id=com.ichi2.anki) ｜ [GitHub Releases](https://github.com/ankidroid/Anki-Android/releases/latest)
 
-2. 前往 [Releases 页面](https://github.com/amemiya02/anki-jlpt-decks/releases/latest)下载需要的级别：
+2. 前往 [Releases 页面](https://github.com/amemiya02/anki-jlpt-decks/releases/latest)下载最新版牌组 `JLPT-Vocab.apkg`（约 440 MB，包含 N5–N1 全部词条）。
 
-   | 级别 | 文件 |
-   | --- | --- |
-   | N5 | `JLPT-Vocab-N5.apkg` |
-   | N4 | `JLPT-Vocab-N4.apkg` |
-   | N3 | `JLPT-Vocab-N3.apkg` |
-   | N2 | `JLPT-Vocab-N2.apkg` |
-   | N1 | `JLPT-Vocab-N1.apkg` |
-
-3. 用 Anki 导入 `.apkg` 文件。首次导入建议勾选「导入所有牌组预设配置」。各级别会归入同一个总牌组「JLPT词汇」。
+3. 用 Anki 导入 `.apkg` 文件。首次导入建议勾选「导入所有牌组预设配置」。导入后总牌组为「JLPT词汇」，N5–N1 各为一个子牌组，可以只学需要的级别。
 
 4. [注册](https://ankiweb.net/account/signup)并[登录 AnkiWeb 账号](https://ankiweb.net/account/login)，即可在多台设备之间同步学习进度。首次同步请等媒体文件上传完成后，再同步其他设备。
 
@@ -118,7 +109,7 @@ N3–N1 按在该级别真题中出现的场次分级（同一场多次出现只
 - **每日上限**　自带预设为每天 20 张新卡。如果当天的复习经常做不完，先减少新卡量。
 - **FSRS**　建议在牌组选项中开启。
 - **音频**　保持「不自动播放音频」为勾选状态，翻面时模板会自动播放单词。其他方式见[音频播放](#音频播放)。
-- **学习顺序**　备考时间有限时，先学「高频」，再学「中频」。
+- **学习顺序**　点进要考的级别学习即可，不必从 N5 开始；时间有限时，先学「高频」，再学「中频」。
 
 Anki 官方手册：[简体中文](https://open-spaced-repetition.github.io/anki-manual-zh-CN/intro.html) ｜ [English](https://docs.ankiweb.net/)
 
